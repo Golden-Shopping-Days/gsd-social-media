@@ -1,3 +1,4 @@
-# gsd-social-media
+# Golden Shopping Days – Social-Media-Grafiken
 
-Grafiken und Content für die Social-Media-Kanäle von Golden Shopping Days.
+Freigegebene Grafiken für die Planung in Metricool (Instagram, Facebook, TikTok, Pinterest).
+Hier liegen nur Beiträge, die im Content-Dashboard freigegeben wurden.
